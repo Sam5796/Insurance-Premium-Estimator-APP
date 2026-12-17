@@ -1,5 +1,7 @@
 # Insurance Premium Estimator
 
+**Live demo:** [insurance-premium-estimator-app-by-sam.streamlit.app](https://insurance-premium-estimator-app-by-sam.streamlit.app/)
+
 A Streamlit app that estimates annual medical insurance charges from a person's age, sex, BMI, number of children and smoking status. It also shows how well the model performs and where it falls short.
 
 Built with Python, pandas, scikit-learn, seaborn and Streamlit.
